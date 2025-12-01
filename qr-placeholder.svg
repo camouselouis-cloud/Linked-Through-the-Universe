@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <!-- Decorative pseudo-QR blocks (placeholder only) -->
+  <g fill="#050505">
+    <rect x="32" y="32" width="120" height="120" rx="6" />
+    <rect x="360" y="32" width="120" height="120" rx="6" />
+    <rect x="32" y="360" width="120" height="120" rx="6" />
+    <!-- small pattern to imply a QR code -->
+    <g transform="translate(180,120) scale(1.2)">
+      <rect x="0" y="0" width="8" height="8" />
+      <rect x="12" y="0" width="8" height="8" />
+      <rect x="24" y="0" width="8" height="8" />
+      <rect x="0" y="12" width="8" height="8" />
+      <rect x="12" y="12" width="8" height="8" />
+      <rect x="24" y="12" width="8" height="8" />
+      <rect x="0" y="24" width="8" height="8" />
+      <rect x="12" y="24" width="8" height="8" />
+      <rect x="24" y="24" width="8" height="8" />
+      <rect x="48" y="6" width="8" height="8" />
+      <rect x="56" y="18" width="8" height="8" />
+      <rect x="6" y="48" width="8" height="8" />
+      <rect x="18" y="56" width="8" height="8" />
+    </g>
+  </g>
+  <text x="256" y="490" font-family="Segoe UI, Arial" font-size="14" fill="#222" text-anchor="middle">file:///C:/Users/camou/OneDrive/Attachments/Index_Interstellar%20Space.html</text>
+</svg>
